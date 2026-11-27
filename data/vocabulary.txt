@@ -1,0 +1,349 @@
+# Formato: palavra|portugues|categoria|prompt para o YOLO-World (opcional)|artigo (opcional)
+# A categoria "ignore" serve de isoca para o detector: o que cair nela e descartado.
+# Depois de mudar este arquivo, rode: python scripts/prepare_offline.py
+
+# ---- ignorar (isca) ----
+person|pessoa|ignore
+hand|mão|ignore|human hand
+finger|dedo|ignore|human finger
+face|rosto|ignore|human face
+smartphone|celular|ignore|mobile phone
+
+# ---- food ----
+apple|maçã|food
+banana|banana|food
+orange|laranja|food
+lemon|limão|food
+tomato|tomate|food
+carrot|cenoura|food
+onion|cebola|food
+potato|batata|food
+bread|pão|food||a piece of
+egg|ovo|food
+cheese|queijo|food||a piece of
+pizza|pizza|food
+sandwich|sanduíche|food
+cake|bolo|food
+cookie|biscoito|food
+donut|rosquinha|food
+watermelon|melancia|food
+pineapple|abacaxi|food
+strawberry|morango|food
+broccoli|brócolis|food
+hot dog|cachorro-quente|food
+
+# ---- kitchen ----
+cup|xícara|kitchen|coffee cup
+glass|copo|kitchen|drinking glass
+mug|caneca|kitchen
+bottle|garrafa|kitchen
+plate|prato|kitchen
+bowl|tigela|kitchen
+fork|garfo|kitchen
+knife|faca|kitchen|kitchen knife
+spoon|colher|kitchen
+frying pan|frigideira|kitchen
+pot|panela|kitchen|cooking pot
+kettle|chaleira|kitchen
+toaster|torradeira|kitchen
+microwave|micro-ondas|kitchen
+refrigerator|geladeira|kitchen
+blender|liquidificador|kitchen
+can|lata|kitchen|tin can
+jar|pote|kitchen|glass jar
+
+# ---- furniture ----
+chair|cadeira|furniture
+table|mesa|furniture
+sofa|sofá|furniture
+bed|cama|furniture
+lamp|abajur|furniture|table lamp
+shelf|prateleira|furniture
+clock|relógio de parede|furniture|wall clock
+mirror|espelho|furniture
+vase|vaso|furniture
+pillow|travesseiro|furniture
+curtain|cortina|furniture
+door|porta|furniture
+bench|banco|furniture|park bench
+
+# ---- electronics ----
+laptop|notebook|electronics
+monitor|monitor|electronics|computer monitor
+keyboard|teclado|electronics|computer keyboard
+mouse|mouse|electronics|computer mouse
+remote control|controle remoto|electronics
+headset|fone de ouvido|electronics|headphones
+camera|câmera|electronics
+speaker|caixa de som|electronics|loudspeaker
+television|televisão|electronics
+charger|carregador|electronics|phone charger
+cable|cabo|electronics|electric cable
+tablet|tablet|electronics|tablet computer
+printer|impressora|electronics
+fan|ventilador|electronics|electric fan
+light bulb|lâmpada|electronics
+
+# ---- clothing ----
+shirt|camisa|clothing
+hat|chapéu|clothing
+cap|boné|clothing|baseball cap
+shoe|sapato|clothing
+sock|meia|clothing
+backpack|mochila|clothing
+handbag|bolsa|clothing
+wallet|carteira|clothing
+watch|relógio de pulso|clothing|wristwatch
+umbrella|guarda-chuva|clothing
+belt|cinto|clothing
+tie|gravata|clothing|necktie
+jacket|jaqueta|clothing
+glove|luva|clothing
+scarf|cachecol|clothing
+suitcase|mala|clothing
+
+# ---- school ----
+book|livro|school
+notebook|caderno|school|paper notebook
+pen|caneta|school
+pencil|lápis|school
+eraser|borracha|school
+ruler|régua|school
+scissors|tesoura|school||a pair of
+stapler|grampeador|school
+envelope|envelope|school
+calculator|calculadora|school
+tape|fita adesiva|school|roll of tape|a roll of
+folder|pasta|school
+paper clip|clipe|school
+
+# ---- tools ----
+hammer|martelo|tools
+screwdriver|chave de fenda|tools
+wrench|chave inglesa|tools
+key|chave|tools
+padlock|cadeado|tools
+flashlight|lanterna|tools
+ladder|escada|tools
+rope|corda|tools
+tape measure|trena|tools
+battery|pilha|tools
+drill|furadeira|tools|power drill
+bucket|balde|tools
+broom|vassoura|tools
+
+# ---- toys (brinquedos, esportes, musica) ----
+ball|bola|toys
+basketball|bola de basquete|toys
+tennis racket|raquete de tênis|toys
+skateboard|skate|toys
+bicycle|bicicleta|toys
+kite|pipa|toys
+teddy bear|urso de pelúcia|toys
+doll|boneca|toys
+guitar|violão|toys|acoustic guitar
+balloon|balão|toys
+frisbee|frisbee|toys
+trophy|troféu|toys
+toy car|carrinho|toys
+
+# ---- vehicles (veiculos e transito) ----
+car|carro|vehicles
+bus|ônibus|vehicles
+truck|caminhão|vehicles
+motorcycle|moto|vehicles
+airplane|avião|vehicles
+boat|barco|vehicles
+train|trem|vehicles
+helicopter|helicóptero|vehicles
+traffic light|semáforo|vehicles
+stop sign|placa de pare|vehicles
+
+# ---- animals ----
+dog|cachorro|animals
+cat|gato|animals
+bird|pássaro|animals
+horse|cavalo|animals
+cow|vaca|animals
+sheep|ovelha|animals
+elephant|elefante|animals
+giraffe|girafa|animals
+zebra|zebra|animals
+bear|urso|animals
+lion|leão|animals
+monkey|macaco|animals
+fish|peixe|animals
+rabbit|coelho|animals
+pig|porco|animals
+butterfly|borboleta|animals
+turtle|tartaruga|animals
+duck|pato|animals
+chicken|galinha|animals
+
+# ---- nature ----
+tree|árvore|nature
+flower|flor|nature
+plant|planta|nature|potted plant
+leaf|folha|nature
+cactus|cacto|nature
+
+# ---- bathroom ----
+toothbrush|escova de dentes|bathroom
+soap|sabonete|bathroom|bar of soap|a bar of
+towel|toalha|bathroom
+comb|pente|bathroom
+hair dryer|secador de cabelo|bathroom
+sink|pia|bathroom
+toilet|vaso sanitário|bathroom
+
+# ---- home (outros itens da casa) ----
+candle|vela|home
+gift|presente|home|gift box
+flag|bandeira|home
+trash can|lixeira|home
+box|caixa|home|cardboard box
+
+# ======== ampliacao: faculdade e casa ========
+# ---- faculdade: sala de aula e escritorio ----
+whiteboard|quadro branco|school
+sticky note|post-it|school
+pencil case|estojo|school
+pencil sharpener|apontador|school
+globe|globo terrestre|school
+map|mapa|school
+poster|cartaz|school
+binder|fichário|school
+clipboard|prancheta|school
+calendar|calendário|school
+notepad|bloco de notas|school
+projector|projetor|school
+graduation cap|capelo de formatura|school
+id badge|crachá|school
+bulletin board|mural de avisos|school
+locker|armário de escola|school|school locker
+vending machine|máquina de vendas|school
+# ---- faculdade: laboratorio ----
+microscope|microscópio|school
+test tube|tubo de ensaio|school
+lab coat|jaleco|clothing
+goggles|óculos de proteção|school|safety goggles|a pair of
+# ---- faculdade e casa: eletronicos ----
+microphone|microfone|electronics
+flash drive|pen drive|electronics|usb flash drive
+router|roteador|electronics|wifi router
+power strip|régua de energia|electronics
+webcam|webcam|electronics
+circuit board|placa de circuito|electronics
+game controller|controle de videogame|electronics
+earbuds|fones de ouvido sem fio|electronics||a pair of
+power bank|carregador portátil|electronics
+drone|drone|electronics
+air conditioner|ar-condicionado|electronics
+fire extinguisher|extintor|tools
+water fountain|bebedouro|home|drinking fountain
+# ---- moveis e casa ----
+desk|escrivaninha|furniture
+stool|banquinho|furniture
+wardrobe|guarda-roupa|furniture
+nightstand|criado-mudo|furniture
+rug|tapete|home
+doormat|capacho|home
+hanger|cabide|home|clothes hanger
+blanket|cobertor|home
+window|janela|home
+picture frame|porta-retrato|home
+mailbox|caixa de correio|home
+laundry basket|cesto de roupa|home
+ironing board|tábua de passar|home
+iron|ferro de passar|home|clothes iron
+washing machine|máquina de lavar|home
+vacuum cleaner|aspirador de pó|home
+mop|esfregão|home
+hammock|rede de descanso|home
+bean bag|puff|furniture
+aquarium|aquário|home|fish tank
+birdcage|gaiola|home
+leash|coleira|home|dog leash
+thermometer|termômetro|home
+medical kit|kit de primeiros socorros|home|first aid kit
+# ---- cozinha ----
+coffee maker|cafeteira|kitchen
+teapot|bule|kitchen
+cutting board|tábua de corte|kitchen
+colander|escorredor|kitchen
+ladle|concha|kitchen
+spatula|espátula|kitchen
+bottle opener|abridor de garrafa|kitchen
+can opener|abridor de latas|kitchen
+lunch box|marmita|kitchen
+salt shaker|saleiro|kitchen
+napkin|guardanapo|kitchen
+tray|bandeja|kitchen
+sponge|esponja|kitchen|kitchen sponge
+apron|avental|kitchen
+rice cooker|panela elétrica de arroz|kitchen
+pressure cooker|panela de pressão|kitchen
+stove|fogão|kitchen
+oven|forno|kitchen
+air fryer|fritadeira elétrica|kitchen
+# ---- banheiro ----
+bathtub|banheira|bathroom
+tissue box|caixa de lenços|bathroom
+shampoo|xampu|bathroom|shampoo bottle|a bottle of
+toothpaste|pasta de dente|bathroom|tube of toothpaste|a tube of
+hairbrush|escova de cabelo|bathroom
+bathroom scale|balança|bathroom
+# ---- roupas e acessorios ----
+boots|botas|clothing||a pair of
+sandals|sandálias|clothing||a pair of
+flip-flops|chinelos|clothing||a pair of
+sunglasses|óculos de sol|clothing||a pair of
+dress|vestido|clothing
+skirt|saia|clothing
+jeans|calça jeans|clothing||a pair of
+shorts|bermuda|clothing||a pair of
+hoodie|moletom|clothing
+bracelet|pulseira|clothing
+necklace|colar|clothing
+helmet|capacete|clothing
+# ---- ferramentas e jardim ----
+pliers|alicate|tools||a pair of
+saw|serra|tools|hand saw
+paintbrush|pincel|tools
+toolbox|caixa de ferramentas|tools
+garden hose|mangueira|tools
+watering can|regador|tools
+shovel|pá|tools
+wheelbarrow|carrinho de mão|tools
+lawn mower|cortador de grama|tools
+# ---- esportes, musica e jogos ----
+piano|piano|toys
+violin|violino|toys
+drum|tambor|toys|drum musical instrument
+trumpet|trompete|toys
+dumbbell|halter|toys
+yoga mat|tapete de yoga|toys
+chess board|tabuleiro de xadrez|toys
+cards|baralho|toys|playing cards|a deck of
+puzzle|quebra-cabeça|toys|jigsaw puzzle
+skates|patins|toys|roller skates|a pair of
+# ---- comida ----
+mango|manga|food
+peach|pêssego|food
+pear|pera|food
+kiwi|kiwi|food
+avocado|abacate|food
+coconut|coco|food
+pumpkin|abóbora|food
+cucumber|pepino|food
+mushroom|cogumelo|food
+bell pepper|pimentão|food
+garlic|alho|food|head of garlic|a head of
+grapes|uvas|food|bunch of grapes|a bunch of
+ice cream|sorvete|food|ice cream cone|an
+hamburger|hambúrguer|food
+cupcake|cupcake|food
+chocolate|chocolate|food|chocolate bar|a bar of
+milk|leite|food|milk carton|a carton of
+# ---- natureza ----
+sunflower|girassol|nature
